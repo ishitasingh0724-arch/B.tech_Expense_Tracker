@@ -1,0 +1,12 @@
+[
+    {
+        "amount": 200.0,
+        "category": "food",
+        "description": "lunch"
+    },
+    {
+        "amount": 450.0,
+        "category": "gym",
+        "description": "workout"
+    }
+]
